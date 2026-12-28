@@ -1,15 +1,39 @@
 # AutoStudio for Android Auto
 
-**AutoStudio** (`com.lite.autostudio`) is a car-ready dashboard, web browser, YouTube player, and analogue speedometer cluster built for **Android Auto** screens.
+**AutoStudio** (`com.lite.autostudio`) is a car-ready OEM-style instrument cluster, app launcher, web browser, and YouTube player built for **Android Auto** screens.
 
-> **Latest Release:** Download `AutoStudio.apk` from the [**Releases**](https://github.com/workinghub40344/AutoStudio/releases/latest) page.
+> **Latest Release (`v2.0.0`):** Download `AutoStudio.apk` from the [**Releases**](https://github.com/workinghub40344/AutoStudio/releases/latest) page.
+
+---
+
+## Screenshots
+
+### Android Auto (Car Screen)
+| OEM Instrument Cluster & MID | Car App Launcher (Real Icons) |
+| :---: | :---: |
+| ![AutoStudio Instrument Cluster](screenshots/car_cluster.jpg) | ![AutoStudio Car Apps Launcher](screenshots/car_apps.jpg) |
+
+### Phone Companion App
+| Drive | Library | Settings |
+| :---: | :---: | :---: |
+| <img src="screenshots/phone_drive.png" width="240" alt="Drive Tab" /> | <img src="screenshots/phone_library.png" width="240" alt="Library Tab" /> | <img src="screenshots/phone_settings.png" width="240" alt="Settings Tab" /> |
+
+---
+
+## What's New in v2.0.0
+- **Full Android Auto / OEM Redesign:** Clean OLED obsidian palette across both Car and Phone companion UI (`Drive`, `Library`, `Settings`).
+- **Real Full-Color App Icons:** Crisp vector brand icons on the 3-column Car launcher (**YouTube**, **Google**, **JioSaavn**, **Windy**, **Wikipedia**, **Lofi Beats**, **Radio Mirchi**, **Browser**, **Cluster**) plus automatic favicon loading for custom bookmarks.
+- **OEM Analog Speedometer & Unified MID Cluster:** Matte dark `0–240 km/h` dial with classic red-orange needle (zero overlap with dial digits), redline zone, digital clock, live signal bars, charging battery indicator, `Max speed`, `Trip distance`, and `GPS status`.
+- **Smooth YouTube Quality Popup Scrolling:** Fixed scrolling inside YouTube mobile & desktop quality/settings bottom sheets (including fullscreen playback) with proper `overflow-y` CSS, Shadow DOM traversal, accumulated scroll deltas, and momentum fling.
+- **Overlap-Free Car Dock & Corner Clearance:** Floating center dock pill (`Cluster`, `Apps`, `Back`, Keyboard, Reload) and proper clearance around Android Auto's floating app-grid corner button.
 
 ---
 
 ## Features
-- **Car-Ready Web & YouTube Player:** Smooth playback on your car head unit with improved YouTube quality popup scrolling.
-- **Dedicated Analogue Speedometer Cluster:** Real car-style `0–240 km/h` analogue dial with animated needle, redline zone, and live trip telemetry (`MAX SPEED`, `TRIP DIST`, `BATTERY`, `NETWORK`, `GPS SIGNAL`, `TIME`).
-- **Floating Bottom Navigation Bar:** Easy-to-tap Home, Back, and `🏎 Speed` switcher centered for car touchscreens.
+- **Car-Ready Web & YouTube Player:** Smooth browsing and YouTube playback on your head unit with built-in ad & tracker blocking and scrollable quality popups.
+- **Dedicated Analogue Speedometer Cluster:** Real car-style `0–240 km/h` analogue dial with animated needle, redline zone, and unified trip computer MID.
+- **3-Column Car App Launcher:** Instant access to YouTube, Google, JioSaavn, Windy, Wikipedia, live radio streams, and custom bookmarks with real icons.
+- **Phone Companion App:** Send URLs or YouTube searches straight to the car screen, manage bookmarks/radio streams, customize screen scale/DPI, User-Agent, and accent color.
 
 ---
 
@@ -67,7 +91,7 @@ Follow **Method 1 (No PC)** or **Method 2 (With PC)** below so Android Auto reco
 1. On your phone, open **Settings** -> search for **Android Auto** (or open the Android Auto app).
 2. Scroll down to **Version** (Version and permission info) and **tap it 10 times** until it asks *"Allow development settings?"* -> tap **OK**.
 3. Tap the **3-dot menu (⋮)** in the top-right corner -> **Developer settings**.
-4. Scroll down and **check ✅ `Unknown sources`**.
+4. Scroll down and **check `Unknown sources`**.
 5. *(Optional)* Set **Application mode** to **Developer**.
 
 ---
@@ -80,9 +104,9 @@ Follow **Method 1 (No PC)** or **Method 2 (With PC)** below so Android Auto reco
 ---
 
 ## How to Use AutoStudio in the Car
-- **Home / Dashboard:** Open websites, YouTube, or bookmarks directly on your car display.
-- **Analogue Speedometer Cluster:** Tap the **`🏎 Speed`** button on the bottom navigation bar (or `🏎 Speed Cluster` on the dashboard) to switch to the clean full-screen speedometer + mobile telemetry view.
-- **YouTube Quality:** Tap the settings gear in YouTube and scroll inside the quality popup to pick your preferred resolution.
+- **Apps Launcher:** Tap **YouTube**, **Google**, **JioSaavn**, **Windy**, **Wikipedia**, **Lofi Beats**, **Radio Mirchi**, or any custom bookmark from the car icon grid.
+- **Analogue Speedometer Cluster:** Tap **Cluster** on the top bar or floating dock pill to switch to the full-screen `0–240 km/h` speedometer + unified MID trip computer.
+- **Browser & YouTube:** Tap **Browser** to browse full-screen; tap **Settings → Quality** in YouTube and scroll smoothly inside the popup to choose your resolution.
 
 ---
 
